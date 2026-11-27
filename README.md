@@ -35,15 +35,16 @@ Meu objetivo é transformar problemas reais em soluções tecnológicas eficient
 ---
 
 ## 📂 Projetos profissionais e acadêmicos
-
 ### 🤖 Automação de relatórios
-Automação da extração e organização de documentos utilizando Python e Selenium, reduzindo tarefas manuais e repetitivas.
 
-### 🖥️ GLPI - Gestão de chamados
-Implantação de um sistema de gerenciamento de chamados e ativos de TI utilizando Docker, MySQL e Linux.
+Projeto demonstrativo baseado em uma demanda profissional real.
+Automação da extração e organização de relatórios em PDF,
+com identificação individual de disciplinas, tratamento de
+erros e prevenção de duplicidades.
 
-[Visualizar repositório](https://github.com/KauanHenriqueClaro/glpi-faculdade)
+**Tecnologias:** Python e Playwright.
 
+[Visualizar repositório](https://github.com/KauanHenriqueClaro/automacao-relatorios)
 ### 🔗 API de consulta de dados
 Desenvolvimento de uma API REST utilizando Node.js, Express e PostgreSQL, com rotas GET para consulta de informações.
 
